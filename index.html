@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وب‌استودیو | آژانس توسعه وب</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#aaa;--accent:#fff;--border:#2a2a2a;--card:#111}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555;--accent:#000;--border:#e5e5e5;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma,"Vazirmatn",sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+.container{max-width:1100px;margin:auto;padding:1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+nav a{color:var(--fg);text-decoration:none;margin-right:1.5rem}
+.hero{padding:6rem 0 4rem;text-align:center}
+.hero h1{font-size:3.2rem;font-weight:700;margin-bottom:1rem}
+.hero p{font-size:1.25rem;color:var(--muted);max-width:650px;margin:0 auto 2rem}
+.btn{background:var(--accent);color:var(--bg);padding:1rem 2rem;text-decoration:none;border-radius:8px;font-weight:600;display:inline-block}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem;margin:4rem 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.8rem}
+.section{margin:4rem 0}
+.section h2{font-size:2rem;text-align:center;margin-bottom:2rem}
+.toggle{background:none;border:1px solid var(--border);color:inherit;padding:0.5rem 1rem;border-radius:6px;cursor:pointer}
+footer{text-align:center;padding:2rem 0;color:var(--muted);border-top:1px solid var(--border);margin-top:3rem}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>وب‌استودیو</strong>
+<nav>
+<a href="#services">خدمات</a>
+<a href="#contact">تماس</a>
+</nav>
+<button class="toggle" id="theme">تم روشن</button>
+</header>
+<section class="hero">
+<h1>وب‌سایت‌هایی که فروش می‌کنند</h1>
+<p>آژانس توسعه وب متخصص در ساخت صفحات لندینگ، داشبورد و اپلیکیشن‌های وب فارسی</p>
+<a href="#contact" class="btn">درخواست مشاوره</a>
+</section>
+<section id="services" class="section">
+<h2>خدمات ما</h2>
+<div class="services">
+<div class="card"><h3>لندینگ حرفه‌ای</h3><p>صفحات تبدیل‌گرا با طراحی مینیمال</p></div>
+<div class="card"><h3>داشبورد وب</h3><p>پنل‌های مدیریتی سریع و قابل استفاده</p></div>
+<div class="card"><h3>اپلیکیشن وب</h3><p>ساخت محصولات وب کامل با React</p></div>
+</div>
+</section>
+<section id="contact" class="section" style="text-align:center">
+<h2>شروع پروژه شما</h2>
+<p style="margin-bottom:1.5rem;color:var(--muted)">ایمیل: hello@webstudio.ir</p>
+<a href="mailto:hello@webstudio.ir" class="btn">ارسال پیام</a>
+</section>
+<footer>&copy; ۱۴۰۵ وب‌استودیو</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تم تیره':'تم روشن'};
+</script>
+</body>
+</html>
